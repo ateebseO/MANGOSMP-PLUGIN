@@ -1,0 +1,26 @@
+name: MangoPractice
+version: 0.3.0
+main: net.mangosmp.practice.MangoPractice
+api-version: '1.21'
+author: MangoSMP
+description: Practice network for MangoSMP
+libraries:
+  - org.xerial:sqlite-jdbc:3.46.1.0
+commands:
+  mp:
+    description: MangoPractice main command
+    usage: /mp <play|leave|duel|accept|decline|rematch|ffa|spectate|lobby|stats|top|menu|setup|setspawn|reload|forceend|help>
+    aliases: [practice]
+permissions:
+  mangopractice.admin:
+    description: Setup, spawn, reload, and admin controls
+    default: op
+  mangopractice.play:
+    description: Play Practice modes
+    default: true
+  mangopractice.backup.view:
+    description: List, inspect and show the status of player backups
+    default: op
+  mangopractice.backup.restore:
+    description: Restore a player's Survival backup (logged)
+    default: op

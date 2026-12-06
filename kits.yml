@@ -1,0 +1,62 @@
+# MangoPractice kits. Items are applied in order. Use slot to place an item.
+# enchants format: "name:level", e.g. "sharpness:3"
+kits:
+  sword:
+    display-name: "&6Sword"
+    icon: IRON_SWORD
+    armor:
+      helmet:
+        material: IRON_HELMET
+        enchants: ["protection:2"]
+      chestplate:
+        material: IRON_CHESTPLATE
+        enchants: ["protection:2"]
+      leggings:
+        material: IRON_LEGGINGS
+        enchants: ["protection:2"]
+      boots:
+        material: IRON_BOOTS
+        enchants: ["protection:2"]
+    items:
+      - {material: IRON_SWORD, amount: 1, slot: 0, enchants: ["sharpness:2", "unbreaking:3"]}
+      - {material: GOLDEN_APPLE, amount: 8, slot: 1}
+      - {material: ENDER_PEARL, amount: 4, slot: 2}
+  classic:
+    display-name: "&6Classic"
+    icon: DIAMOND_SWORD
+    armor:
+      helmet:
+        material: DIAMOND_HELMET
+        enchants: ["protection:3"]
+      chestplate:
+        material: DIAMOND_CHESTPLATE
+        enchants: ["protection:3"]
+      leggings:
+        material: DIAMOND_LEGGINGS
+        enchants: ["protection:3"]
+      boots:
+        material: DIAMOND_BOOTS
+        enchants: ["protection:3"]
+    items:
+      - {material: DIAMOND_SWORD, amount: 1, slot: 0, enchants: ["sharpness:3", "unbreaking:3"]}
+      - {material: GOLDEN_APPLE, amount: 4, slot: 1}
+  mace:
+    display-name: "&6Mace"
+    icon: MACE
+    armor:
+      helmet:
+        material: DIAMOND_HELMET
+        enchants: ["protection:3"]
+      chestplate:
+        material: DIAMOND_CHESTPLATE
+        enchants: ["protection:3"]
+      leggings:
+        material: DIAMOND_LEGGINGS
+        enchants: ["protection:3"]
+      boots:
+        material: DIAMOND_BOOTS
+        enchants: ["protection:3", "feather_falling:4"]
+    items:
+      - {material: MACE, amount: 1, slot: 0, enchants: ["density:5", "breach:4", "wind_burst:3"]}
+      - {material: WIND_CHARGE, amount: 32, slot: 1}
+      - {material: GOLDEN_APPLE, amount: 8, slot: 2}

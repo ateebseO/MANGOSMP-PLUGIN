@@ -1,0 +1,24 @@
+# MangoPractice game modes. Each mode uses a kit from kits.yml.
+# duel: 1v1 duels and queues. ffa: free-for-all. ranked: Elo queues.
+modes:
+  sword:
+    display-name: "&6Sword"
+    kit: sword
+    icon: IRON_SWORD
+    duel: true
+    ffa: true
+    ranked: true
+  classic:
+    display-name: "&6Classic"
+    kit: classic
+    icon: DIAMOND_SWORD
+    duel: true
+    ffa: false
+    ranked: true
+  mace:
+    display-name: "&6Mace"
+    kit: mace
+    icon: MACE
+    duel: true
+    ffa: true
+    ranked: true

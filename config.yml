@@ -1,0 +1,24 @@
+# MangoPractice main configuration.
+setup-complete: false
+debug: false
+
+arenas:
+  # Number of duel arenas generated on the practice world at startup.
+  duel-count: 6
+  # Number of FFA arenas generated on the practice world at startup.
+  ffa-count: 1
+
+anti-abuse:
+  # Master switch for combat tagging, spawn protection, command filtering, teleport checks and cooldowns.
+  # One-match-at-a-time checks always apply.
+  enabled: true
+  # Seconds after being hit in FFA during which logging out counts as a death.
+  combat-tag-seconds: 15
+  # Seconds of invulnerability to players after an FFA spawn or respawn.
+  ffa-spawn-protection-seconds: 3
+  # Players within this many blocks of an FFA spawn point cannot be hurt, and cannot attack.
+  ffa-spawn-zone-radius: 6
+  # Seconds before a player can queue again after leaving practice.
+  queue-cooldown-seconds: 3
+  # Commands players may use while in a queue, duel, FFA, or spectating. Everything else is blocked.
+  allowed-commands-in-matches: [mp, practice, msg, tell, r, help]
