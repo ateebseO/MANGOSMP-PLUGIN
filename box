@@ -1,1 +1,57 @@
-src/main/java/net/mangosmp/practice/MangoPractice.java
+src/main/java/net/mangosmp/practice/MangoPractice.javapackage net.mangosmp.practice;
+
+import org.bukkit.Bukkit;
+import org.bukkit.ChatColor;
+import org.bukkit.command.Command;
+import org.bukkit.command.CommandSender;
+import org.bukkit.entity.Player;
+import org.bukkit.plugin.java.JavaPlugin;
+
+public class MangoPractice extends JavaPlugin {
+
+    @Override
+    public void onEnable() {
+        getLogger().info("MangoPractice enabled!");
+        getLogger().info("MangoSMP Practice is ready!");
+    }
+
+    @Override
+    public void onDisable() {
+        getLogger().info("MangoPractice disabled.");
+    }
+
+    @Override
+    public boolean onCommand(CommandSender sender, Command command,
+                             String label, String[] args) {
+
+        if (!command.getName().equalsIgnoreCase("mp")) {
+            return false;
+        }
+
+        if (!(sender instanceof Player player)) {
+            sender.sendMessage("This command can only be used by a player.");
+            return true;
+        }
+
+        if (args.length == 0 || args[0].equalsIgnoreCase("help")) {
+            player.sendMessage(ChatColor.GOLD + "§lMangoPractice");
+            player.sendMessage("§e/mp help §7- Show commands");
+            player.sendMessage("§e/mp lobby §7- Return to lobby");
+            player.sendMessage("§e/mp menu §7- Open practice menu");
+            return true;
+        }
+
+        if (args[0].equalsIgnoreCase("lobby")) {
+            player.sendMessage(ChatColor.GREEN + "Welcome to MangoPractice!");
+            return true;
+        }
+
+        if (args[0].equalsIgnoreCase("menu")) {
+            player.sendMessage(ChatColor.YELLOW + "Practice menu coming soon!");
+            return true;
+        }
+
+        player.sendMessage(ChatColor.RED + "Unknown command. Use /mp help");
+        return true;
+    }
+}
